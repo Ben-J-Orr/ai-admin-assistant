@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output (load the unpacked extension from here)
+dist/
+
+# local secrets — the OpenAI key is entered in the extension's settings, never committed
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.log
+*.tsbuildinfo
+dist-demo/
